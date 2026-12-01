@@ -9,7 +9,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="百工校准档案">
-<meta name="description" content="海亮实验中学西藏班徽州实践教育电子手册：寻脉徽州·匠心报国，我的徽州百工校准档案">
+<meta name="description" content="海亮实验中学海那班徽州实践教育电子手册：寻脉徽州·匠心报国，我的徽州百工校准档案">
 <title>寻脉徽州·匠心报国 | 我的徽州百工校准档案</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
@@ -407,7 +407,7 @@ footer.foot{text-align:center;padding:16px 20px 12px;color:var(--ink2);font-size
   <main id="main">
     <section class="view on" id="v-home">
       <div id="hero">
-                        <span class="bl">海亮实验中学 · 西藏班实践教育</span>
+                        <span class="bl">海亮实验中学 · 海那班实践教育</span>
         <h1>寻脉徽州 · 匠心报国</h1>
         <div class="sub">我的徽州百工校准档案</div>
         <div class="sub2">文化熏陶 → 认同自信 → 立志报国　|　3 天 2 晚</div>
@@ -786,9 +786,9 @@ var ART={
 /* ============ 内容数据 ============ */
 var CRAFTS=['徽墨','徽州竹雕','徽州鱼灯','徽州烧饼','徽派园林'];
 var PROMPTS=[
- {n:'方案一 · 讲清它是什么',d:'第一次提问，先要一份完整初稿',t:'你是徽州非遗讲解员。我是海亮实验中学西藏班的高一学生，要把「{craft}」讲给高原的亲友听。请用高一学生能懂的话，写一份讲解初稿：① 它是什么、主要用什么材料；② 最关键的一道制作工序是怎样的；③ 它在徽州人的生活里做什么用。300 字以内。'},
- {n:'方案二 · 聚焦一道工序',d:'换角度提问，只要把工序讲透',t:'我是海亮实验中学西藏班的高一学生，要把「{craft}」讲给高原的亲友听。请写一份讲解初稿，重点放在最关键的一道制作工序上：从准备材料到完成，一步步怎么做、用到什么工具、哪一步最见功夫。用高一学生能懂的话，300 字以内。'},
- {n:'方案三 · 从生活里有啥用讲起',d:'再换角度，从用途和讲究切入',t:'我是海亮实验中学西藏班的高一学生，要把「{craft}」讲给高原的亲友听。请写一份讲解初稿，从它出现在徽州人生活的哪些场合讲起：做什么用、有什么讲究或寓意、为什么能传到今天。用高一学生能懂的话，300 字以内。'}
+ {n:'方案一 · 讲清它是什么',d:'第一次提问，先要一份完整初稿',t:'你是徽州非遗讲解员。我是海亮实验中学海那班的高一学生，要把「{craft}」讲给高原的亲友听。请用高一学生能懂的话，写一份讲解初稿：① 它是什么、主要用什么材料；② 最关键的一道制作工序是怎样的；③ 它在徽州人的生活里做什么用。300 字以内。'},
+ {n:'方案二 · 聚焦一道工序',d:'换角度提问，只要把工序讲透',t:'我是海亮实验中学海那班的高一学生，要把「{craft}」讲给高原的亲友听。请写一份讲解初稿，重点放在最关键的一道制作工序上：从准备材料到完成，一步步怎么做、用到什么工具、哪一步最见功夫。用高一学生能懂的话，300 字以内。'},
+ {n:'方案三 · 从生活里有啥用讲起',d:'再换角度，从用途和讲究切入',t:'我是海亮实验中学海那班的高一学生，要把「{craft}」讲给高原的亲友听。请写一份讲解初稿，从它出现在徽州人生活的哪些场合讲起：做什么用、有什么讲究或寓意、为什么能传到今天。用高一学生能懂的话，300 字以内。'}
 ];
 function promptText(t){
  var craft=String(ST.craft||'').trim();
@@ -1371,7 +1371,7 @@ function renderAspCompare(){
 }
 /* AI 润色立志卡提示词 */
 function aspPrompt(){
- return '请根据我下面的行前立志与三天实践记录，为我（高一学生）生成一张竖版"立志卡"图片，只需要图片，不要写口播稿。图片要求：① 标题"寻脉徽州 匠心报国"；② 用一句话写出我的志向（从下面的内容里提炼，不要空话套话）；③ 落款"海亮实验中学西藏班 · '+(ST.name||'我')+'"；④ 配色庄重、图文清晰，适合打印和分享。内容只能来自下面我提供的信息，不要编造。\n\n认领手艺：'+(ST.craft||'未填')+
+ return '请根据我下面的行前立志与三天实践记录，为我（高一学生）生成一张竖版"立志卡"图片，只需要图片，不要写口播稿。图片要求：① 标题"寻脉徽州 匠心报国"；② 用一句话写出我的志向（从下面的内容里提炼，不要空话套话）；③ 落款"海亮实验中学海那班 · '+(ST.name||'我')+'"；④ 配色庄重、图文清晰，适合打印和分享。内容只能来自下面我提供的信息，不要编造。\n\n认领手艺：'+(ST.craft||'未填')+
   '\n行前想学的本领：'+(ST.aspWant||'未填')+'\n为什么想学：'+(ST.msg||'未填')+'\n行前小目标：'+(ST.aspGoal||'未填')+
   '\n现场记录与感悟：'+FIELDS.map(function(F,i){var o=ST.spots[i];return spotDone(i)?(F.short+'：'+(o.digit||'')+'；'+(o.action||'')+'；'+(o.quote||'')):'';}).filter(Boolean).join('　')+
   '\n我最想说的话：'+(ST.aspCard||'未填')+'\n回校后要做的一件事：'+(ST.aspPlan||'未填')+'\n希望将来为家乡、为祖国争光的领域：'+(ST.aspGlory||'未填')+'\n最打动我的：'+(ST.reflect||'未填');
@@ -1506,7 +1506,7 @@ function drawCard(){
   ctx.strokeStyle='rgba(47,111,94,.4)';ctx.beginPath();ctx.moveTo(120,H-118);ctx.lineTo(W-120,H-118);ctx.stroke();
   ctx.textAlign='center';ctx.fillStyle='#2f6f5e';ctx.font='700 24px '+KF;
   ctx.fillText('改对的，从来不只是一句话',W/2,H-82);
-  ctx.fillStyle='#6b7f78';ctx.font='16px '+PF;ctx.fillText('海亮实验中学 · 西藏班实践教育',W/2,H-50);
+  ctx.fillStyle='#6b7f78';ctx.font='16px '+PF;ctx.fillText('海亮实验中学 · 海那班实践教育',W/2,H-50);
   ctx.save();ctx.translate(W-118,H-176);ctx.rotate(-.08);ctx.fillStyle='#2f6f5e';mk(-42,-42,84,84,14);ctx.fill();
   ctx.fillStyle='#f0f7f3';ctx.font='700 26px '+KF;ctx.textAlign='center';ctx.fillText('百',0,-8);ctx.fillText('工',0,26);ctx.restore();
   return y;
@@ -1543,7 +1543,7 @@ function PDFDoc(){
   c.strokeStyle='rgba(47,111,94,.35)';c.lineWidth=1;
   c.beginPath();c.moveTo(PDF_L,142);c.lineTo(PDF_W-PDF_R,142);c.stroke();
   c.beginPath();c.moveTo(PDF_L,PDF_H-90);c.lineTo(PDF_W-PDF_R,PDF_H-90);c.stroke();
-  c.textAlign='center';c.fillStyle='#6b7f78';c.font='15px '+PF;c.fillText('海亮实验中学 · 西藏班实践教育',PDF_W/2,PDF_H-58);
+  c.textAlign='center';c.fillStyle='#6b7f78';c.font='15px '+PF;c.fillText('海亮实验中学 · 海那班实践教育',PDF_W/2,PDF_H-58);
   c.textAlign='right';c.fillText('第 '+n+' 页',PDF_W-PDF_R,PDF_H-58);cy=PDF_TOP;}
  function room(h){if(cy+h>PDF_BOT)newPage();}
  function put(h,fn){room(h);fn(c,PDF_L,cy);cy+=h;}
@@ -1580,7 +1580,7 @@ function PDFDoc(){
  function cover(){sec='封面';sub='';newPage();var cc=c,W=PDF_W;
   var g=cc.createLinearGradient(0,0,W,760);g.addColorStop(0,'#3c4b52');g.addColorStop(.55,'#233b39');g.addColorStop(1,'#1a2b28');
   cc.fillStyle=g;cc.fillRect(41,41,W-82,700);cc.strokeStyle='#aac4b6';cc.lineWidth=2;cc.strokeRect(62,62,W-124,658);
-  cc.textAlign='center';cc.fillStyle='#aac4b6';cc.font='16px '+PF;cc.fillText('海亮实验中学 · 西藏班实践教育',W/2,150);
+  cc.textAlign='center';cc.fillStyle='#aac4b6';cc.font='16px '+PF;cc.fillText('海亮实验中学 · 海那班实践教育',W/2,150);
   cc.fillStyle='#f2f9f5';cc.font='700 52px '+KF;cc.fillText('寻脉徽州 · 匠心报国',W/2,246);
   cc.font='600 28px '+KF;cc.fillStyle='#aac4b6';cc.fillText('我的徽州百工校准档案',W/2,306);
   cc.strokeStyle='rgba(217,189,130,.6)';cc.lineWidth=1;cc.beginPath();cc.moveTo(W/2-180,340);cc.lineTo(W/2+180,340);cc.stroke();
